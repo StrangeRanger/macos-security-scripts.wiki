@@ -1,6 +1,6 @@
 # Introduction
 
-`root-disabler.sh` disables the root account. This prevents users from being able to log into root via `su`. Note that it doesn't not prevent users from becoming root via methods such as `sudo su`.
+`root-disabler.sh` disables the root account. This prevents users from being able to log into root via `su`. Note that it doesn't prevent users from becoming root via methods such as `sudo su`.
 
 Example output:
 
@@ -14,12 +14,12 @@ dsenableroot:: ***Successfully disabled root user.
 
 ## Change Log
 
-### v1.0.1
+### v1.0.1 - 2020-09-20
 
-* N/A
+#### Changed
 
-<hr>
+* Renamed file
 
-### v1.0.0
+### v1.0.0 - N/A
 
 * Initial creation
