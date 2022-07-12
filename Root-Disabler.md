@@ -1,6 +1,6 @@
 # Introduction
 
-`root-disabler.sh` disables the root account. This prevents users from being able to log into root via `su`. Note that it doesn't prevent users from becoming root via methods such as `sudo su`.
+`root-locker.sh` locks and removes the root account's password (if one is set). This prevents users from successfully logging into the root account via `su`. Note that it doesn't not prevent users from becoming root via methods such as `sudo su`.
 
 Example output:
 
