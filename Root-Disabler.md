@@ -18,10 +18,8 @@ dsenableroot:: ***Successfully disabled root user.
 
 #### Changed
 
-* Renamed file
-
-<hr>
+- Renamed file.
 
 ### v1.0.0 - N/A
 
-* Initial creation
+- Initial creation.
