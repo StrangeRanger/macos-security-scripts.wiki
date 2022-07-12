@@ -14,6 +14,12 @@ dsenableroot:: ***Successfully disabled root user.
 
 ## Change Log
 
+### v1.0.2 - 2022-07-12
+
+#### Changed
+
+- Changed how the variables used to change the color of output text, are formatted, in the hopes of increasing portability.
+
 ### v1.0.1 - 2020-09-20
 
 #### Changed
