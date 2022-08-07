@@ -6,4 +6,4 @@ This repository is a collection of scripts designed to help secure/harden macOS.
 
 Hardening:
 
-* [[Root Disabler]]
+* [[Root Locker]]
