@@ -1,3 +1,3 @@
 * [[Home]]
 * Hardening
-  * [[Root Disabler]]
+  * [[Root Locker]]
